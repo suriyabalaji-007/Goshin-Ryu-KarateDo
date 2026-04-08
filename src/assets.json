@@ -1,0 +1,231 @@
+{
+  "branding": {
+    "logo": "/goshin ryu.jpeg",
+    "name": "GOSHIN RYU",
+    "subName": "KARATE DO"
+  },
+  "hero": {
+    "background": "/assets/hero_bg_new.png"
+  },
+  "about": {
+    "mainImage": "/assets/about_action.jpeg"
+  },
+  "kumite": {
+    "sparringImage": "/assets/kumite_sparring.png"
+  },
+  "gallery": [
+    {
+      "src": "/assets/hero_bg.jpeg",
+      "alt": "Traditional Dojo Training",
+      "span": "col-span-2 row-span-2"
+    },
+    {
+      "src": "/assets/gallery_kata_1.png",
+      "alt": "Pricing Moment",
+      "span": ""
+    },
+    {
+      "src": "/assets/kumite_sparring.jpg",
+      "alt": "Kumite Sparring",
+      "span": ""
+    },
+    {
+      "src": "/assets/gallery_tournament_2.jpg",
+      "alt": "Tournament Arena",
+      "span": "col-span-2"
+    },
+    {
+      "src": "/assets/kumite_sparring1.jpg",
+      "alt": "Kumite Sparring",
+      "span": "col-span-2"
+    },
+    {
+      "src": "/assets/kumite_sparring2.jpg",
+      "alt": "Sensei-Gathering at Mumbai",
+      "span": ""
+    },
+    {
+      "src": "/assets/kumite_sparring3.jpeg",
+      "alt": "Kicking",
+      "span": ""
+    },
+    {
+      "src": "/assets/kumite_sparring4.jpeg",
+      "alt": "Dojo-Group-Photo",
+      "span": ""
+    },
+    {
+      "src": "/assets/gallery_tournament_1.jpg",
+      "alt": "Tournament Arena",
+      "span": "col-span-2"
+    },
+       {
+      "src": "/assets/gallery_dojo_1.jpeg",
+      "alt": "Dojo Group Photo",
+      "span": ""
+    },
+    {
+      "src": "/assets/about_action.jpeg",
+      "alt": "Tournament Arena",
+      "span": "col-span-2"
+    },
+ 
+    {
+      "src": "/assets/gallery_training_1.jpeg",
+      "alt": "Sparring Practice",
+      "span": ""
+    },
+    {
+      "src": "/assets/gallery_kids_1.jpg",
+      "alt": "Sensei-Posing",
+      "span": ""
+    },
+    {
+      "src": "/assets/kumite_sparring9.png",
+      "alt": "Winning Moment",
+      "span": ""
+    },
+    {
+      "src": "/assets/kumite_sparring8.png",
+      "alt": "Sensei-Gathering at Mumbai",
+      "span": ""
+    },
+    {
+      "src": "/assets/kumite_sparring7.jpg",
+      "alt": "Kicking",
+      "span": "col-span-2"
+    }
+  ],
+  "instructors": [
+    {
+      "name": "Sensei Takeshi Yamamoto",
+      "belt": "10th Dan Black Belt",
+      "exp": "50+ years",
+      "specialization": "Foundational Shotokan",
+      "image": "/assets/instructor_0.png",
+      "instagram": "#",
+      "facebook": "#",
+      "region": "International"
+    },
+    {
+      "name": "Shihan Raj koli",
+      "belt": "7th Dan Black Belt",
+      "exp": "30+ years",
+      "specialization": "President Of Goshinryu (India)",
+      "image": "/assets/instructor_1.png",
+      "instagram": "https://www.instagram.com/karate.sebastian/",
+      "facebook": "https://www.facebook.com/karatesebastian.sebastian",
+      "region": "India"
+    },
+    {
+      "name": "Shihan S",
+      "belt": "4th Dan Black Belt",
+      "exp": "30+ years",
+      "specialization": "Vice-President Of Goshinryu (India)",
+      "image": "/assets/instructor_1.png",
+      "instagram": "https://www.instagram.com/karate.sebastian/",
+      "facebook": "https://www.facebook.com/karatesebastian.sebastian",
+      "region": "India"
+    },
+    {
+      "name": "Shihan Sebastian",
+      "belt": "5th Dan Black Belt",
+      "exp": "30+ years",
+      "specialization": "President Of Goshinryu (Tamilnadu)",
+      "image": "/assets/instructor_1.png",
+      "instagram": "https://www.instagram.com/karate.sebastian/",
+      "facebook": "https://www.facebook.com/karatesebastian.sebastian",
+      "region": "India"
+    },
+    {
+      "name": "Renshi Sivakumar",
+      "belt": "3rd Dan Black Belt",
+      "exp": "25+ years",
+      "specialization": "Genral Secretery Of Goshinryu (Tamilnadu)",
+      "image": "/assets/sivamaster.jpg",
+      "instagram": "https://www.instagram.com/si.vakumar217?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+      "facebook": "https://www.facebook.com/karate.siva",
+      "region": "India"
+    },
+    {
+      "name": "Sensei Jagathesh",
+      "belt": "1st Dan Black Belt",
+      "exp": "18+ years",
+      "specialization": "Member Of Goshinryu (Tamilnadu)",
+      "image": "/assets/instructor_6.png",
+      "instagram": "https://www.instagram.com/jagadishkrishnamoorthyofficial/",
+      "facebook": "#",
+      "region": "India"
+    },
+    {
+      "name": "Sensei Suriyabalaji",
+      "belt": "1st Dan Black Belt",
+      "exp": "13+ years",
+      "specialization": "Member Of Goshinryu (Tamilnadu)",
+      "image": "/assets/instructor_3.png",
+      "instagram": "https://www.instagram.com/sensei_suriyabalaji?igsh=cmswdTJvcXFvczMx",
+      "facebook": "#",
+      "region": "India"
+    },
+    {
+      "name": "Sensei Mathavan",
+      "belt": "1st Dan Black Belt",
+      "exp": "6+ years",
+      "specialization": "Member Of Goshinryu (Tamilnadu)",
+      "image": "/assets/instructor_4.jpeg",
+      "instagram": "https://www.instagram.com/_maddy_karate_men?igsh=ZzFjeHh5ajA4NjM5",
+      "facebook": "#",
+      "region": "India"
+    },
+    {
+      "name": "Sensei Krishna kanth",
+      "belt": "1st Dan Black Belt",
+      "exp": "6+ years",
+      "specialization": "Member Of Goshinryu (Tamilnadu)",
+      "image": "/assets/instructor_5.jpeg",
+      "instagram": "https://www.instagram.com/kalatta_kicha?igsh=MXJrdGllenk3aHl6Nw==",
+      "facebook": "https://www.facebook.com/profile.php?id=100044993626023",
+      "region": "India"
+    },
+    {
+      "name": "Sensei Yuki Tanaka",
+      "belt": "6th Dan Black Belt",
+      "exp": "35+ years",
+      "specialization": "Advanced Kata",
+      "image": "/assets/instructor_9.png",
+      "instagram": "#",
+      "facebook": "#",
+      "region": "International"
+    },
+    {
+      "name": "Sensei Elena Rossi",
+      "belt": "4th Dan Black Belt",
+      "exp": "20+ years",
+      "specialization": "Sport Kumite",
+      "image": "/assets/instructor_2.png",
+      "instagram": "#",
+      "facebook": "#",
+      "region": "International"
+    },
+    {
+      "name": "Shihan Vasanthan",
+      "belt": "7th Dan Black Belt",
+      "exp": "40+ years",
+      "specialization": "Kobudo master",
+      "image": "/assets/instructor_10.png",
+      "instagram": "#",
+      "facebook": "#",
+      "region": "International"
+    },
+    {
+      "name": "Sensei Amira Zayed",
+      "belt": "3rd Dan Black Belt",
+      "exp": "12+ years",
+      "specialization": "Practical Self-Defense",
+      "image": "/assets/instructor_8.png",
+      "instagram": "#",
+      "facebook": "#",
+      "region": ""
+    }
+  ]
+}
